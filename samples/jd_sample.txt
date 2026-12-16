@@ -1,0 +1,149 @@
+AI Software Engineer - Ensono (remote, Europe)
+
+At Ensono, our purpose is to be a relentless ally, disrupting the status quo and unleashing our clients to Do Great Things! We enable our clients to achieve key business outcomes that reshape how our world runs. As an expert technology adviser and managed service provider with cross-platform certifications, Ensono empowers our clients to keep up with continuous change and embrace innovation.
+Developing impactful solutions is something we do together at Ensono because Ideas Start Here. Great things happen when many voices are heard, and people are supported to run with their ideas. On our teams, you will be backed by leaders with a passion for our business. This is a place where your ideas can Do Great Things.
+We can Do Great Things because we have great Associates. The Ensono Core Values unify our diverse talents and are woven into how we do business.
+Adventure starts here. Here you will be a part of a team that encourages you to master your craft, ask tomorrow’s questions today, and chart your path. Our Associates focus on client impact with curiosity and a feeling of relentless commitment.
+About the role
+Join Ensono’s Delivery Efficiency and Improvements team and help make enterprise service delivery smarter, simpler and more effective. You will build practical AI-enabled applications and workflow automations that reduce manual effort, connect teams with trusted information and support better operational decisions.
+As an AI Software Engineer, you will design, build and maintain production-ready software spanning Python backend services, React/TypeScript user interfaces, enterprise data integrations and AI agents. You will combine strong engineering fundamentals with applied AI to deliver secure, reliable and maintainable solutions.
+This role offers a mix of backend engineering, full-stack development and agentic AI. The balance will vary by project. You will work with stakeholders across Poland, the UK, the US and India while following Polish working hours.
+Key Accountabilities
+Application & Backend Engineering
+Develop and
+maintain
+Python applications,
+FastAPI
+services, APIs and business logic supporting service delivery and client engagement.
+Build intuitive full-stack features with React, TypeScript/JavaScript and CSS, integrating user interfaces with APIs and databases.
+Create reusable, accessible components for operational dashboards, forms,
+reporting
+and workflow tools.
+Define clear API contracts, validation
+rules
+and secure, account-scoped application behaviour; coordinate integration and testing.
+Applied AI & Agentic Systems
+Build LLM-powered assistants and agents that securely retrieve enterprise information and carry out authorised business actions.
+Embed AI capabilities into operational workflows, including summaries, task extraction, reporting, feedback
+analysis
+and conversational insights.
+Develop reliable agent orchestration, asynchronous execution, conversation history, feedback
+mechanisms
+and usage monitoring.
+Data Engineering & Integration
+Write and optimise SQL queries and connect applications with Snowflake,
+PostgreSQL
+and enterprise data sources.
+Develop database schemas,
+migrations
+and data pipelines, including synchronisation and audit metadata.
+Maintain reliable data access and persistence; investigate data-quality,
+performance
+and integration issues.
+Business Workflow Automation
+Automate operational workflows such as task management, delegation, approvals, notifications,
+escalations
+and lifecycle updates.
+Build scheduled reporting and communication workflows with
+appropriate logging
+, retry handling and failure notifications.
+Translate business needs into clear technical requirements and practical AI-enabled solutions in partnership with stakeholders.
+Security, Reliability & Engineering Quality
+Apply secure access controls, request validation, audit trails and safe configuration practices across applications and integrations.
+Monitor and improve performance,
+reliability
+and AI usage costs; troubleshoot failures using logs,
+metrics
+and operational evidence.
+Write maintainable, tested code and reusable components; keep documentation and deployment guidance current.
+Contribute to code reviews, defect resolution, user acceptance testing and release coordination across teams.
+Use AI-assisted development tools responsibly to improve engineering productivity and quality.
+Experience & Qualifications
+5+ years of hands-on Python development experience, with practical experience delivering and
+maintaining
+enterprise applications.
+Strong SQL
+proficiency
+and practical experience with relational databases, data
+integration
+and schema migrations; ability to work with Snowflake and PostgreSQL.
+Experience with
+FastAPI
+, API development, asynchronous
+processing
+and application-service integration.
+Working experience with React and TypeScript/JavaScript, including API integration, reusable
+components
+and accessible business interfaces.
+Practical understanding of LLM integration, prompt engineering, agent
+orchestration
+and tool execution, including conversation state,
+feedback
+and usage controls.
+Experience implementing business-process automation, scheduled jobs, reporting,
+notifications
+and data-driven workflows.
+Experience with automated testing, Git-based collaboration, debugging, logging,
+permissions
+and secure application
+behavior
+.
+Ability to translate business needs into maintainable software, document technical decisions and collaborate across application,
+platform
+and business teams.
+Creativity, problem solving and the ability to work independently while coordinating effectively within a collaborative team.
+Preferred Experience
+Experience with
+LangGraph
+,
+LangChain
+, Redis, Alembic,
+Streamlit
+or Vega-Lite, depending on the application.
+Familiarity with RAG, vector databases and search pipelines where required by a use case.
+Experience with MCP-based integrations, A2A or similar agent-interoperability approaches where applicable.
+Experience with LLM-provider integrations and AI-assisted development harnesses.
+Understanding of compliance frameworks and data privacy in AI applications.
+What Success Looks Like in the First 3–6 Months
+Deliver tested AI-enabled application features and workflow automations that address agreed service-delivery needs.
+Connect agents and application workflows to enterprise data and business actions with
+appropriate permissions
+,
+persistence
+and auditability.
+Support reliable operation through monitoring, logging, failure
+handling
+and maintainable integrations.
+Collaborate with global stakeholders through requirements clarification, demonstrations, UAT and release support;
+maintain
+clear technical documentation.
+What We Offer
+Opportunity to reshape enterprise operations through practical AI deployment.
+Work on global AI and data automation initiatives with significant business impact.
+Collaboration with technologists and business leaders.
+Flexible work arrangements and access to the
+Percipio
+learning platform.
+Participation in internal AI communities, innovation
+forums
+and conferences.
+Ensono Culture Alignment
+At Ensono, we value curiosity, ownership and collaboration. You will have room to experiment, share ideas and challenge the status quo while working with colleagues to deliver technology that makes a measurable difference. We succeed together by building solutions that are useful, secure and sustainable.
+Benefits
+We believe that great work deserves great rewards. In return for your ideas, commitment and ambition, we’ll give you a very competitive base salary and a range of benefits as soon as you join. On top of your highly competitive base salary, we offer:
+Flexible and remote work opportunities
+Performance bonus
+Training and development programs
+Worldwide career opportunities
+Community outreach and mentoring opportunities
+Learning platforms
+My Benefit system
+Wellness Platform support from Virgin Pulse
+Life insurance
+Lunch card
+Study leave
+One paid day off for charity events
+Sabbatical
+Extended parental leave
+Rental or co-financing of office equipment
+Referral bonus program

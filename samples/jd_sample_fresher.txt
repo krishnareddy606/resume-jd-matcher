@@ -1,0 +1,25 @@
+Machine Learning Intern - Data Team (Hyderabad, 6 months)
+
+About the role
+We are a small analytics team building tools for our operations group. As an ML intern you will
+work with our data analyst to clean messy spreadsheets, train baseline models and put the results
+in front of the people who use them.
+
+What you will do
+- Clean and prepare data with Python and pandas.
+- Train and evaluate baseline machine learning models with scikit-learn.
+- Build simple dashboards or internal web apps with Streamlit.
+- Write short notes explaining what a model does and where it fails.
+
+What we are looking for
+- Final-year student in computer science, AI/ML or a related field.
+- Required: Python, pandas, scikit-learn.
+- Required: basic SQL, enough to pull your own data.
+- Required: Git for version control.
+- Preferred: experience with Streamlit or another way of shipping a demo.
+- Preferred: basic statistics, including precision, recall and why accuracy alone can mislead.
+- Good communication: you will explain results to people who are not engineers.
+
+What we offer
+- Stipend of 15,000 per month, 6 months, based in Hyderabad.
+- A mentor who reviews your code weekly.

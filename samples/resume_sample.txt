@@ -1,0 +1,40 @@
+ARJUN MEHTA
+Final-year B.Tech (Artificial Intelligence and Machine Learning)
+Hyderabad, India | arjun.mehta@example.com | +91 90000 00000
+linkedin.com/in/arjunmehta-example | github.com/arjunmehta-example
+
+SUMMARY
+Final-year AI and ML student. I build small, working machine learning applications
+end to end: data cleaning, model training, and a web interface people can actually use.
+
+EDUCATION
+B.Tech, Artificial Intelligence and Machine Learning, Malla Reddy University, 2023-2027
+Relevant coursework: Data Structures, DBMS, Operating Systems, Design and Analysis of Algorithms, Machine Learning
+
+SKILLS
+Languages: Python, Java, SQL
+Libraries: pandas, NumPy, scikit-learn, matplotlib, Streamlit
+Tools: Git, GitHub, VS Code, MySQL, Jupyter Notebook
+
+PROJECTS
+Blood Bank Management System - Java, MySQL, JDBC
+- Built a desktop application for a blood bank with donor registration, stock tracking and issue records.
+- Designed a normalized MySQL schema with 6 tables and wrote the JDBC layer for all database operations.
+- Reduced a manual register lookup that took about 5 minutes to a search that returns in under a second.
+
+SMS Spam Detector - Python, scikit-learn, Streamlit
+- Trained a TF-IDF plus logistic regression classifier on 5,574 labelled SMS messages.
+- Removed 403 duplicate messages before splitting the data, which stopped the model from scoring 99% by memorising repeats.
+- Reached 98.2% accuracy and caught 91.6% of spam on 1,035 held-out messages; deployed the demo with Streamlit.
+
+Movie Recommender - Python, pandas, Streamlit
+- Compared genre-similarity recommendations against collaborative filtering on the MovieLens small dataset.
+- Measured both with hit rate at 10 and wrote up why the collaborative model did no better than recommending the ten most popular films.
+
+RAY Desktop Assistant - Python, PyQt5, Whisper, OpenCV
+- Built a desktop assistant that takes voice commands, transcribes them locally with Whisper and runs the matching action.
+- Added face recognition with OpenCV so the assistant only unlocks for a registered user.
+
+ACHIEVEMENTS
+- Solved 150+ problems on LeetCode covering arrays, strings, trees and dynamic programming.
+- Presented the SMS spam detector at a college technical symposium.
